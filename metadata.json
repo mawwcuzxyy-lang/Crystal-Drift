@@ -1,0 +1,6 @@
+{
+  "name": "Krystal Drift",
+  "description": "Game arcade 2D: kendalikan robot penambang DRILL-09 di planet kristal Vespera, kumpulkan energi, lakukan Pulse Dash, dan hindari runtuhan batu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
